@@ -1,1 +1,32 @@
+name: Test_02
 
+
+on:
+  # push: 
+#     workflow_dispatch:
+
+
+  schedule:
+    - cron: "43 13 * * *"
+    - cron: "35 14 * * *"
+    - cron: "49 15 * * *"
+env:
+    TOKEN1: ${{ secrets.TOKEN1 }}
+    TOKEN2: ${{ secrets.TOKEN2 }}
+    TOKEN3: ${{ secrets.TOKEN3 }}
+    TOKEN4: ${{ secrets.TOKEN4 }}
+    TOKEN5: ${{ secrets.TOKEN5}}
+
+
+
+jobs:
+    Daily-Run:
+        runs-on: ubuntu-24.04
+
+        steps:
+            - name: Checkout Code
+              uses: actions/checkout@v4
+            - name: Install Dependencies
+              run: pip install -r requirements.txt 
+            - name: Run App
+              run: python test02.py
