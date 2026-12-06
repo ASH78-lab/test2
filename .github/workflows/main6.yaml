@@ -8,7 +8,7 @@ on:
 
   schedule: 
 
-        - cron: '18 1 * * *'
+        - cron: '00 2 * * *'
        
 env:
     TOKEN1: ${{ secrets.TOKEN1 }}
