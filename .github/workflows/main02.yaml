@@ -3,21 +3,21 @@ name: Test_02
 
 on:
   # push: 
-#     workflow_dispatch:
+    workflow_dispatch:
 
 
-  schedule:
-    - cron:  '18 1 * * *'
-    - cron:  '24 2 * * *'
-    - cron:  '27 2 * * *'
-    - cron:  '25 3 * * *'
-    - cron:  '17 4 * * *'
-    - cron:  '44 4 * * *'
-    - cron:  '35 5 * * *'
-    - cron:  '13 7 * * *'
-    - cron:  '34 8 * * *'
-    - cron:  '2 10 * * *'
-    - cron:  '44 10 * * *'
+  # schedule:
+  #   - cron:  '18 1 * * *'
+  #   - cron:  '24 2 * * *'
+  #   - cron:  '27 2 * * *'
+  #   - cron:  '25 3 * * *'
+  #   - cron:  '17 4 * * *'
+  #   - cron:  '44 4 * * *'
+  #   - cron:  '35 5 * * *'
+  #   - cron:  '13 7 * * *'
+  #   - cron:  '34 8 * * *'
+  #   - cron:  '2 10 * * *'
+  #   - cron:  '44 10 * * *'
 
 
 
