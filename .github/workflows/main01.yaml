@@ -3,13 +3,13 @@ name: Test_01
 
 on:
   # push: 
-#     workflow_dispatch:
+    workflow_dispatch:
 
 
-  schedule: 
+  # schedule: 
 
 
-        - cron: '0 2-12 * * *'
+  #       - cron: '0 2-12 * * *'
 env:
     TOKEN1: ${{ secrets.TOKEN1 }}
     TOKEN2: ${{ secrets.TOKEN2 }}
